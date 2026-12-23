@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101315">
+<meta name="description" content="TakeJoin · TakeJoin fonctionne sans compte. L’app ne contient ni publicité, ni traceurs, ni outils d’analyse tiers.">
+<meta name="referrer" content="no-referrer">
+<title>Confidentialité de l’app · TakeJoin</title>
+<link rel="alternate" hreflang="en" href="privacy.html">
+<link rel="alternate" hreflang="nl" href="privacy-nl.html">
+<link rel="alternate" hreflang="de" href="privacy-de.html">
+<link rel="alternate" hreflang="fr" href="privacy-fr.html">
+<link rel="alternate" hreflang="es" href="privacy-es.html">
+<link rel="alternate" hreflang="it" href="privacy-it.html">
+<link rel="alternate" hreflang="pt-BR" href="privacy-pt-BR.html">
+<link rel="alternate" hreflang="ja" href="privacy-ja.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20104%22%20width%3D%2230%22%20height%3D%2232%22%20aria-hidden%3D%22true%22%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M11%2011Q11%200%2021%206L58%2026%2011%2073Z%22/%3E%3Cpath%20fill%3D%22%23a5f0cc%22%20d%3D%22M11%2086L66%2031%2094%2047Q104%2052%2094%2057L21%2097Q10%20103%2011%2086Z%22/%3E%3C/svg%3E">
+<style>:root{color-scheme:dark;--ink:#101315;--jade:#a5f0cc;--tone:#b9c5c6;--line:#364044;--bright:#f8fafb}
+*{box-sizing:border-box}
+html{background:var(--ink);color:var(--bright);font:100%/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;scroll-padding-top:1rem}
+body,h1,h2,p{margin:0}body{overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
+a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}a:hover,summary:hover{color:var(--jade)}
+:focus-visible{outline:3px solid var(--jade);outline-offset:3px;border-radius:4px}
+.wrap{width:min(90%,68rem);margin-inline:auto}
+.skip{position:absolute;background:var(--jade);color:var(--ink);padding:.75rem;transform:translateY(-200%);z-index:5}
+.skip:focus{transform:translateY(0)}.skip:hover{color:#000}
+header{border-bottom:1px solid var(--line)}
+.bar,nav,.brand,.languages summary,.intro,footer{display:flex;align-items:center}
+.bar{min-height:5rem;gap:clamp(1rem,4vw,3rem)}
+.brand{gap:.52rem;margin-right:auto;font-size:1.55rem;font-weight:740;letter-spacing:-.025em}
+.bar a{text-decoration:none;min-height:2.75rem;display:flex;align-items:center}
+nav{gap:clamp(1rem,3vw,2rem);font-size:.96rem;font-weight:550;color:var(--tone)}
+[aria-current=page]{color:var(--jade)}
+nav [aria-current=page]{text-decoration:underline;text-underline-offset:.6em;text-decoration-thickness:2px}
+summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+.languages{position:relative;font-size:.94rem}
+.languages summary{gap:.6rem;min-height:2.75rem}
+.languages i{height:.46rem;width:.46rem;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:0 .2rem .18rem 0}
+.languages[open] i{transform:rotate(225deg);margin-top:.45rem}
+.languages div{position:absolute;z-index:3;top:3.05rem;right:0;width:min(15rem,88vw);border:1px solid #495357;background:#1f2427;padding:.45rem;border-radius:.9rem;box-shadow:0 .9rem 2rem #0005}
+.languages a{padding:.35rem .8rem;border-radius:.5rem}.languages a:hover{background:#2c3539}
+.intro{gap:1rem;justify-content:space-between;padding:clamp(2.4rem,5vw,4.7rem) 0}
+.meta,.n{font:.83rem/1.4 ui-monospace,"SFMono-Regular",Menlo,monospace;color:var(--jade)}
+.meta{letter-spacing:.035em;font-weight:560}
+h1{font-size:clamp(2.35rem,5.2vw,4.45rem);font-weight:730;letter-spacing:-.025em;line-height:1.08;margin:.72rem 0 .95rem;text-wrap:balance}
+.lead{font-size:clamp(1.05rem,2vw,1.22rem);line-height:1.5;color:var(--tone);max-width:49ch;text-wrap:pretty}
+.art{flex:0 0 35%;min-width:0;max-width:35%;height:auto}
+.layout{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(17rem,1fr);gap:clamp(2rem,7vw,5.6rem)}
+.faq,section{border-top:1px solid var(--line)}
+.faq:last-child{border-bottom:1px solid var(--line)}
+.faq summary{display:grid;grid-template-columns:2.6rem auto 1.6rem;align-items:center;font-size:clamp(1.06rem,1.7vw,1.23rem);font-weight:620;letter-spacing:-.006em;line-height:1.38;padding:1.32rem 0}
+.n{font-size:.8rem}
+.faq i{width:1rem;height:1rem;position:relative;justify-self:end;margin-right:.25rem;color:var(--jade)}
+.faq i:before,.faq i:after{content:"";position:absolute;background:currentColor;border-radius:1px}
+.faq i:before{width:100%;height:2px;top:calc(50% - 1px)}
+.faq i:after{height:100%;width:2px;left:calc(50% - 1px)}
+.faq[open] i:after{display:none}
+.faq p,section p{max-width:66ch;font-size:1.035rem;line-height:1.7;color:var(--tone);text-wrap:pretty}
+.faq p{padding:0 1.6rem 1.6rem 2.6rem;margin-top:-.28rem}
+strong{font-weight:610;color:var(--bright)}
+section{padding:1.45rem 0 1.8rem}
+h2{font-size:1.35rem;line-height:1.3;letter-spacing:-.012em;margin-bottom:.6rem}
+.contact{background:#1d2526;padding:clamp(1.25rem,2.2vw,1.7rem);border-radius:1.15rem;position:sticky;top:1.5rem}
+.contact h2{color:var(--jade)}
+.contact p{color:var(--tone)}
+.mail{display:inline-block;font-size:1rem;font-weight:580;padding:.72rem 0;overflow-wrap:anywhere}
+.seller{padding-top:1rem;border-top:1px solid #3c494d;margin-top:.7rem;font-size:.9rem}
+.seller strong{font-size:1rem}
+footer{padding:1.6rem 0 2.1rem;border-top:1px solid var(--line);margin-top:4.7rem;gap:.45rem 1.3rem;flex-wrap:wrap;font-size:.89rem;color:var(--tone)}
+footer a{margin-left:auto;display:inline-flex;align-items:center;min-height:2.75rem}
+@media(max-width:52rem){
+.layout{display:block}.contact{margin-top:2rem;position:static}.bar{gap:1.1rem}.art{max-width:29%}
+}
+@media(max-width:44rem){
+.wrap{width:89%}.bar{flex-wrap:wrap;gap:0;padding:.58rem 0}.brand{font-size:1.43rem}
+nav{order:3;flex:0 0 100%;gap:1.4rem;flex-wrap:wrap}
+.intro{position:relative;display:block;padding:2.35rem 0 2rem}.art{position:absolute;right:0;top:1.7rem;width:29%}
+h1{margin-top:1rem}.lead{font-size:1.05rem}
+.faq summary{padding:1.08rem 0;grid-template-columns:2rem auto 1.55rem}
+.faq p{padding:0 0 1.25rem;margin-top:0;font-size:1rem}
+footer{margin-top:2.7rem;display:block}footer time{display:block}footer a{min-height:3rem}
+}
+@media(max-width:24rem){.languages summary span,.art{display:none}nav{gap:0 1rem}}
+@media(forced-colors:active){.faq i{forced-color-adjust:none;color:CanvasText}.art{display:none}}
+@media print{html{background:white;color:black;color-scheme:light}*{--bright:#000;--tone:#222;--jade:#12402b}header,.art,.faq i{display:none}.layout{display:block}.contact{position:static;background:white;padding:1rem 0}section,.faq{break-inside:avoid}details::details-content{content-visibility:visible}.faq p{display:block}}
+</style>
+</head>
+<body class="privacy">
+<a class="skip" href="#content">Aller au contenu</a>
+<header><div class="wrap bar">
+<a class="brand" href="support-fr.html"><svg viewBox="0 0 100 104" width="30" height="32" aria-hidden="true"><path fill="#fff" d="M11 11Q11 0 21 6L58 26 11 73Z"/><path fill="#a5f0cc" d="M11 86L66 31 94 47Q104 52 94 57L21 97Q10 103 11 86Z"/></svg>TakeJoin</a>
+<nav><a href="support-fr.html">Aide</a><a href="privacy-fr.html" aria-current="page">Confidentialité</a><a href="#contact">Contact</a></nav>
+<details class="languages"><summary aria-label="Langue · Français"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12H22"/></svg><span>Français</span><i></i></summary>
+<div><a lang="en" hreflang="en" href="privacy.html">English</a><a lang="nl" hreflang="nl" href="privacy-nl.html">Nederlands</a><a lang="de" hreflang="de" href="privacy-de.html">Deutsch</a><a lang="fr" hreflang="fr" href="privacy-fr.html" aria-current="page">Français</a><a lang="es" hreflang="es" href="privacy-es.html">Español</a><a lang="it" hreflang="it" href="privacy-it.html">Italiano</a><a lang="pt-BR" hreflang="pt-BR" href="privacy-pt-BR.html">Português (Brasil)</a><a lang="ja" hreflang="ja" href="privacy-ja.html">日本語</a></div></details>
+</div></header>
+<main id="content" class="wrap">
+<div class="intro"><div><p class="meta">TakeJoin 1.0 &nbsp; / &nbsp; iPhone</p><h1>Confidentialité de l’app</h1><p class="lead">TakeJoin fonctionne sans compte. L’app ne contient ni publicité, ni traceurs, ni outils d’analyse tiers.</p></div><svg class="art" viewBox="0 0 400 148" fill="none" aria-hidden="true"><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M21.2 59.8v28.4"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M26.4 62.6v22.7"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M31.6 61.8v24.3"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M36.8 40.7v66.6"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M42.0 49.0v50.1"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M47.2 64.6v18.7"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M52.4 43.8v60.5"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M57.6 28.6v90.8"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M62.8 57.3v33.5"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M68.0 58.5v31.1"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M73.2 51.0v46.0"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M78.4 62.9v22.1"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M83.6 68.5v11.0"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M88.8 56.6v34.8"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M94.0 53.8v40.4"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M99.2 67.1v13.9"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M104.4 63.5v20.9"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M109.6 48.3v51.3"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M114.8 53.4v41.3"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M120.0 60.3v27.4"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M125.2 31.3v85.3"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M130.4 38.8v70.4"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M135.6 64.3v19.4"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M140.8 54.8v38.4"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M146.0 42.4v63.2"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M156.4 65.4v17.2"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M161.6 60.8v26.4"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M166.8 66.1v15.7"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M172.0 69.1v9.7"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M177.2 55.5v37.1"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M182.4 39.6v68.7"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M187.6 59.1v29.8"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M192.8 58.7v30.6"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M198.0 37.8v72.5"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M203.2 46.5v54.9"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M208.4 62.3v23.4"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M213.6 39.9v68.2"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M218.8 43.2v61.5"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M224.0 66.5v15.1"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M229.2 66.3v15.5"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M234.4 58.3v31.4"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M239.6 61.6v24.9"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M244.8 66.6v14.8"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M250.0 54.6v38.9"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M255.2 55.0v38.1"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M260.4 65.6v16.7"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M265.6 51.3v45.5"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M270.8 25.7v96.5"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M276.0 50.3v47.3"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M281.2 60.1v27.7"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M286.4 43.6v60.9"/><path stroke="#a5f0cc" stroke-width="2.8" stroke-linecap="round" d="M291.6 51.9v44.3"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M302.0 55.1v37.8"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M307.2 52.4v43.2"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M312.4 67.4v13.1"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M317.6 68.8v10.4"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M322.8 57.9v32.1"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M328.0 54.4v39.2"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M333.2 64.1v19.8"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M338.4 42.7v62.6"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M343.6 37.8v72.5"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M348.8 61.1v25.7"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M354.0 55.0v38.1"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M359.2 30.5v87.0"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M364.4 49.4v49.2"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M369.6 65.0v18.1"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M374.8 57.8v32.4"/><path stroke="#6c8081" stroke-width="2.8" stroke-linecap="round" d="M380.0 63.1v21.9"/><g stroke="#a5f0cc" stroke-width="2"><rect x="151" y="23" width="144" height="102" rx="10"/><path d="M233 9V139" stroke="white"/></g><path d="M227 5h12v9l-6 7-6-7z" fill="#fff"/></svg></div>
+<div class="layout"><div><section><h2>Caméra et micro</h2><p>Pour filmer, TakeJoin demande l’accès à la caméra pour l’image et au micro pour le son. Vous pouvez retirer chaque autorisation dans les réglages de l’iPhone. Elles sont facultatives pour voir l’exemple, répéter et monter des vidéos locales.</p></section>
+<section><h2>Lecture à voix haute</h2><p>L’iPhone lit le texte localement avec une voix Apple installée. Les deux modes de répétition laissent la caméra et le micro désactivés. L’app n’utilise pas la reconnaissance vocale. La voix de lecture n’est ni enregistrée, ni conservée, ni ajoutée à votre vidéo.</p></section>
+<section><h2>Vos projets</h2><p>Le développeur ne collecte ni textes, ni enregistrements, ni données d’utilisation. L’iPhone conserve les projets, modifications, prises sélectionnées, copies importées et préférences. TakeJoin analyse le niveau sonore et la durée des pauses localement. Les images servent aux vignettes et à l’alignement, sans identification des personnes ni profilage des visages.</p></section>
+<section><h2>Partage et sauvegardes</h2><p>TakeJoin ne propose aucun service de téléversement. Lorsque vous partagez un texte, une prise ou une vidéo exportée, la destination gère la copie et peut la synchroniser en ligne. Les originaux peuvent contenir des métadonnées. Selon vos réglages, les sauvegardes de l’iPhone peuvent inclure des fichiers locaux.</p></section>
+<section><h2>Achats</h2><p>Apple gère le paiement et l’historique des achats. TakeJoin vérifie l’achat unique de Pro via StoreKit et conserve le résultat sur l’appareil pour une utilisation hors ligne. Le développeur ne reçoit aucune donnée de carte bancaire via TakeJoin.</p></section>
+<section><h2>Conservation et suppression</h2><p>Vos projets restent sur l’iPhone jusqu’à leur suppression. Restaurez-les dans <strong>Réglages</strong> → <strong>Corbeille</strong>. <strong>Supprimer définitivement</strong> efface les données du projet. Les originaux et copies importées restent dans <strong>Fichiers → Sur cet iPhone → TakeJoin → Takes</strong> jusqu’à leur suppression manuelle. Des fichiers manquants peuvent empêcher la lecture. Sauvegardez vos fichiers avant de supprimer l’app, car cette action peut effacer tous les projets et prises locaux. Gérez les copies partagées, les exports et les sauvegardes séparément.</p></section>
+</div>
+<aside id="contact"><div class="contact"><h2>Contact</h2><p>Le développeur utilise votre adresse e-mail et votre message pour vous répondre. Vous pouvez demander à consulter, rectifier ou supprimer vos échanges avec l’assistance.</p>
+<a class="mail" href="mailto:support.tedware@gmail.com?subject=TakeJoin%20Confidentialit%C3%A9">support.tedware@gmail.com</a><p class="seller">Développeur et vendeur<br><strong>Ted Maertzdorf</strong></p></div></aside></div>
+</main>
+<footer class="wrap"><span>© Ted Maertzdorf</span><time datetime="2026-12-23">Mis à jour le 23 décembre 2026</time><a href="support-fr.html">Aide</a></footer>
+</body></html>
