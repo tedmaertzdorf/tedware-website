@@ -1,5 +1,8 @@
 (function(){const extra={
   "en": {
+    "ads.report.heading": "Report an unsuitable ad",
+    "ads.report.body": "Tell us which ad you saw and roughly when it appeared. If available, include the app version. Please leave out names, device identifiers, payment details and photos of people.",
+    "ads.report.button": "Report an ad by email",
     "privacy.title": "Privacy Policy",
     "privacy.intro": "How Kitty Catwalk handles your progress, purchases, optional video ads and support requests.",
     "privacy.documentTitle": "Privacy Policy | Kitty Catwalk",
@@ -66,6 +69,9 @@
     "privacy.video.link": "Unity’s privacy policy for players and app users"
   },
   "nl": {
+    "ads.report.heading": "Een ongepaste advertentie melden",
+    "ads.report.body": "Vermeld welke advertentie je zag en ongeveer hoe laat dat was. Geef zo mogelijk ook de appversie door. Laat namen, apparaat-ID’s, betaalgegevens en foto’s van personen weg.",
+    "ads.report.button": "Advertentie melden via e-mail",
     "privacy.title": "Privacybeleid",
     "privacy.intro": "Lees hoe Kitty Catwalk omgaat met je voortgang, aankopen, vrijwillige advertentievideo’s en hulpvragen.",
     "privacy.documentTitle": "Privacybeleid | Kitty Catwalk",
